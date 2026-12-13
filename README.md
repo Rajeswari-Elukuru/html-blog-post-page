@@ -1,2 +1,15 @@
-# html-blog-post-page
-A semantic HTML blog post page built using HTML and SVG
+# HTML Blog Post Page
+##About
+A simple blog post webpage created using HTML. It displays a blog title, author information, and blog content in a structured format.
+##Technologies Used
+-HTML
+##Concepts Learned
+-HTML Document Structure
+-Headings and Paragraphs
+-Text Formatting
+-Links
+-Images
+-HTML Elements and Attributes
+##How to run
+Download the HTML file and open it
+using any web browser.
